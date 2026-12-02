@@ -19,8 +19,8 @@ img{width:100%;height:auto;display:block;border-radius:8px}.hero img{max-height:
 .float-call-txt{display:flex;flex-direction:column;gap:4px;white-space:nowrap;text-align:left}
 .float-call-txt small{font-size:12px;font-weight:800;letter-spacing:.08em;color:#f3d59a}
 .float-call-txt strong{font-size:20px;font-weight:900;letter-spacing:-.02em;color:#fff}
-@media(max-width:700px){.float-stack{right:10px}.float-call{gap:9px;padding:6px 15px 6px 6px}.float-call-ico{width:42px;height:42px}.float-call-txt small{font-size:11px}.float-call-txt strong{font-size:18px}}
-@media(max-width:360px){.float-call{padding:5px 12px 5px 5px;gap:7px}.float-call-ico{width:38px;height:38px}.float-call-txt strong{font-size:16px}}
+@media(max-width:700px){.float-stack{right:8px;top:56%;gap:8px}.float-visit{flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:9px 7px 8px;border-radius:16px;min-width:68px}.float-visit-ico{width:34px;height:34px}.float-visit-txt{align-items:center;white-space:normal;gap:2px}.float-visit-txt small{display:none}.float-visit-txt strong{font-size:13px;line-height:1.2;text-align:center;letter-spacing:-.03em}.float-call{flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:9px 7px 8px;border-radius:16px;min-width:68px}.float-call-ico{width:34px;height:34px}.float-call-txt{align-items:center;white-space:normal;gap:2px}.float-call-txt small{font-size:11px}.float-call-txt strong{font-size:10.5px;letter-spacing:-.03em}}
+@media(max-width:360px){.float-stack{right:6px;gap:7px}.float-visit,.float-call{padding:8px 5px 7px;min-width:64px}.float-visit-ico,.float-call-ico{width:30px;height:30px}.float-visit-txt strong{font-size:12px}.float-call-txt strong{font-size:10px}}
 @media (prefers-reduced-motion:reduce){.float-call,.float-call::after,.float-visit,.float-visit::after{animation:none;transition:none}}
 /* 방문예약 + 혜택문의 세로 플로팅 스택 */
 .float-stack{position:fixed;right:20px;top:58%;transform:translateY(-50%);z-index:7;display:flex;flex-direction:column;align-items:flex-end;gap:10px;max-width:calc(100% - 24px);pointer-events:none}
@@ -34,8 +34,6 @@ img{width:100%;height:auto;display:block;border-radius:8px}.hero img{max-height:
 .float-visit-txt{display:flex;flex-direction:column;gap:4px;white-space:nowrap;text-align:left}
 .float-visit-txt small{font-size:12px;font-weight:800;letter-spacing:.08em;color:#6b5220}
 .float-visit-txt strong{font-size:20px;font-weight:900;letter-spacing:-.02em;color:#123638}
-@media(max-width:700px){.float-stack{gap:9px}.float-visit{gap:9px;padding:6px 15px 6px 6px}.float-visit-ico{width:42px;height:42px}.float-visit-txt small{font-size:11px}.float-visit-txt strong{font-size:18px}}
-@media(max-width:360px){.float-visit{padding:5px 12px 5px 5px;gap:7px}.float-visit-ico{width:38px;height:38px}.float-visit-txt strong{font-size:16px}}
 @media(max-height:560px){.float-stack{top:48%}}
 /* 모델하우스 방문예약 모달 */
 body.vr-lock{overflow:hidden}
